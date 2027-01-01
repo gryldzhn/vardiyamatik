@@ -41,7 +41,10 @@ fieldset{border:0;margin:0;padding:0;grid-column:1/-1}
 .days{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}.days label{background:#fff;color:#103456;border-color:#fff;line-height:1.3}
 .days label:has(:checked){background:#103456;color:#fff}.days small{display:block;font-size:13px;font-weight:600}
 #ask{background:#fff;color:#103456;border-radius:18px;padding:18px;display:grid;gap:12px 20px;align-items:end;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-#ask input{border:2px solid #103456}#cev{margin:0;font-size:20px;font-weight:800;line-height:1.3}
+#ask input{border:2px solid #103456;-webkit-appearance:none;appearance:none;max-width:100%;height:46px;margin-inline:0;text-align:left}
+#ask input::-webkit-date-and-time-value{margin:0;text-align:left}
+#cev{margin:0;font-size:20px;font-weight:800;line-height:1.3}
+@media(min-width:570px){#cev{min-height:46px;display:flex;align-items:center}}
 details{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
 summary::before{content:"+";font-size:22px;margin-right:10px}details[open] summary::before{content:"–"}
